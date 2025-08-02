@@ -1,0 +1,15 @@
+//C program to print 0 or 1 square number pattern
+#include <stdio.h>
+
+int main()
+{
+int i; int y;
+
+for (i=1; i<=5; i++){
+    for (y=1; y<=5; y++){
+        printf("1");
+    }
+    printf("\n");
+}
+    return 0;
+}
